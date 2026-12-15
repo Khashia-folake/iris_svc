@@ -63,7 +63,7 @@ def ingest_data(url):
     df =pd.read_csv(url)
     col_list= df.columns.tolist()
     #df["class"] = df["class"].map({})
-    return set(df["class"].values.tolist{})
+    return set(df["class"].values.tolist())
 
 data = ingest_data(url=github_dataset_url)
 st.dataframe(data)
